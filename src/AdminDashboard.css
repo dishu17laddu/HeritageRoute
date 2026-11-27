@@ -1,0 +1,359 @@
+
+/* ==============================
+   HERITAGEROUTE ADMIN DASHBOARD
+================================ */
+
+.admin-dashboard {
+  min-height: 100vh;
+  background: #f4f6f8;
+  color: #263746;
+  font-family: Arial, sans-serif;
+}
+
+.admin-header {
+  background: #243746;
+  color: white;
+  padding: 22px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.admin-header h1 {
+  font-size: 28px;
+  margin: 0;
+}
+
+.admin-header p {
+  margin: 6px 0 0;
+  color: #d9e2e9;
+}
+
+.admin-back-btn {
+  background: #c18a4b;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.admin-main {
+  max-width: 1200px;
+  margin: auto;
+  padding: 35px 22px;
+}
+
+.admin-main > h2 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.admin-subtitle {
+  color: #718096;
+  margin-bottom: 28px;
+}
+
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.admin-stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.admin-stat-icon {
+  font-size: 30px;
+}
+
+.admin-stat-card h3 {
+  font-size: 16px;
+  margin: 12px 0;
+}
+
+.admin-stat-card p {
+  font-size: 27px;
+  font-weight: bold;
+  color: #a56c35;
+  margin: 0;
+}
+
+/* LANDMARK MANAGEMENT */
+
+.landmark-manager,
+.landmark-list,
+.admin-profile {
+  background: white;
+  padding: 28px;
+  margin-top: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+}
+
+.landmark-manager h2,
+.landmark-list h2,
+.admin-profile h2 {
+  color: #263746;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+.landmark-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.landmark-form input,
+.landmark-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d6dce2;
+  border-radius: 9px;
+  font-size: 15px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.landmark-form textarea {
+  min-height: 105px;
+  resize: vertical;
+}
+
+.landmark-form input:focus,
+.landmark-form textarea:focus {
+  outline: none;
+  border-color: #b77932;
+  box-shadow: 0 0 0 3px rgba(183,121,50,0.12);
+}
+
+.landmark-form-actions,
+.landmark-card-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.landmark-form-actions button,
+.landmark-card-actions button {
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  background: #9a642e;
+  color: white;
+}
+
+.landmark-form-actions button:hover,
+.landmark-card-actions button:hover {
+  opacity: 0.85;
+}
+
+.landmark-card-actions button:last-child {
+  background: #b83232;
+}
+
+.landmark-message {
+  padding: 13px;
+  background: #edf7ed;
+  color: #256b35;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+
+/* LANDMARK CARDS */
+
+.landmark-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.landmark-admin-card {
+  overflow: hidden;
+  border: 1px solid #e4e4e4;
+  border-radius: 13px;
+  background: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.landmark-admin-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.09);
+}
+
+.landmark-admin-card img {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+}
+
+.landmark-admin-content {
+  padding: 18px;
+}
+
+.landmark-admin-content h3 {
+  color: #263746;
+  margin: 0 0 12px;
+}
+
+.landmark-admin-content p {
+  margin-bottom: 12px;
+  line-height: 1.5;
+  color: #65717c;
+}
+
+.landmark-card-actions {
+  margin-top: 16px;
+}
+
+/* LOADING AND ERROR */
+
+.admin-loading,
+.admin-error {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.admin-error h2 {
+  color: #b83232;
+}
+
+.admin-error button {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #243746;
+  color: white;
+  cursor: pointer;
+}
+
+/* ADMIN PROFILE */
+
+.admin-profile p {
+  color: #596775;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+  .admin-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .admin-main {
+    padding: 25px 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .admin-header h1 {
+    font-size: 23px;
+  }
+
+  .landmark-manager,
+  .landmark-list,
+  .admin-profile {
+    padding: 18px;
+  }
+
+  .landmark-form-actions button {
+    width: 100%;
+  }
+}
+
+/* TIMELINE ADMIN MANAGER */
+
+.timeline-admin-section {
+  width: 100%;
+  margin: 20px 0;
+  padding: 25px;
+  background: #f5f1e9;
+  border-radius: 14px;
+}
+
+.timeline-admin-section h3 {
+  color: #263d3b;
+  margin-bottom: 8px;
+}
+
+.timeline-admin-section > p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.timeline-admin-event {
+  padding: 20px;
+  margin-bottom: 18px;
+  background: #ffffff;
+  border: 1px solid #e4d9c8;
+  border-radius: 12px;
+}
+
+.timeline-admin-event h4 {
+  color: #a87939;
+  margin-bottom: 15px;
+}
+
+.timeline-admin-event input,
+.timeline-admin-event textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 12px;
+  border: 1px solid #d8d1c5;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.timeline-admin-event textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.timeline-add-btn,
+.timeline-remove-btn {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.timeline-add-btn {
+  background: #263d3b;
+  color: white;
+}
+
+.timeline-remove-btn {
+  background: #f3dddd;
+  color: #922f2f;
+}
+
+.timeline-add-btn:hover,
+.timeline-remove-btn:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+  .timeline-admin-section {
+    padding: 16px;
+  }
+
+  .timeline-admin-event {
+    padding: 14px;
+  }
+}

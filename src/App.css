@@ -1,0 +1,1277 @@
+
+/* =====================================
+   HERITAGE ROUTE - GLOBAL SETTINGS
+===================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f6f0;
+  color: #26352b;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* =====================================
+   NAVIGATION BAR
+===================================== */
+
+.navbar {
+  min-height: 75px;
+  padding: 15px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.navbar h2 {
+  font-size: 27px;
+  color: #294d35;
+}
+
+.navbar h2 span {
+  color: #bd8b45;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 15px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #bd8b45;
+}
+
+.nav-links button,
+.explore-btn {
+  border: none;
+  background: #315b3b;
+  color: white;
+  padding: 13px 25px;
+  border-radius: 5px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.nav-links button:hover,
+.explore-btn:hover {
+  background: #bd8b45;
+  transform: translateY(-2px);
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero-section {
+  min-height: 520px;
+  padding: 100px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #e8e4d5, #dce7d9);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.tagline {
+  color: #a47737;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  line-height: 1.4;
+  color: #294d35;
+  margin-bottom: 22px;
+}
+
+.hero-description {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  color: #555555;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.explore-btn {
+  padding: 15px 32px;
+  font-weight: bold;
+}
+
+/* =====================================
+   HERITAGE ROUTES SECTION
+===================================== */
+
+.routes-section {
+  text-align: center;
+  padding: 75px 20px;
+  background: #f8f6f0;
+}
+
+.routes-section h2 {
+  color: #294d35;
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.routes-section p {
+  color: #666666;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* =====================================
+   HERITAGE LOCATION CARDS
+===================================== */
+
+.heritage-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1150px;
+  margin: 50px auto 0;
+}
+
+.heritage-card {
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: left;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.heritage-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.heritage-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s;
+}
+
+.heritage-card:hover img {
+  transform: scale(1.04);
+}
+
+.card-content {
+  padding: 24px;
+}
+
+.card-content span {
+  color: #bd8b45;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.card-content h3 {
+  color: #294d35;
+  font-size: 23px;
+  margin: 12px 0;
+}
+
+.card-content p {
+  color: #666666;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.card-content button {
+  background: #315b3b;
+  color: white;
+  border: none;
+  padding: 11px 20px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.card-content button:hover {
+  background: #bd8b45;
+}
+
+/* =====================================
+   INTERACTIVE MAP
+===================================== */
+
+.map-heading {
+  margin-top: 60px;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.map-heading h2 {
+  color: #294d35;
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.map-heading p {
+  color: #666;
+}
+
+.map-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-section {
+  padding: 70px 20px;
+  text-align: center;
+  background: #e8e4d5;
+}
+
+.about-section h2 {
+  color: #294d35;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.about-section p {
+  max-width: 650px;
+  margin: auto;
+  color: #555555;
+  line-height: 1.8;
+}
+
+/* =====================================
+   LOGIN AND REGISTER PAGE
+===================================== */
+
+.auth-page {
+  min-height: 100vh;
+  padding: 90px 20px 50px;
+  background:
+    linear-gradient(rgba(22, 47, 31, 0.82), rgba(22, 47, 31, 0.88)),
+    url('https://images.unsplash.com/photo-1564507592333-c60657eea523?w=1600')
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Back to Home */
+
+.auth-back-btn {
+  position: absolute;
+  top: 25px;
+  left: 7%;
+  background: rgba(255, 255, 255, 0.12);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.auth-back-btn:hover {
+  background: #bd8b45;
+  border-color: #bd8b45;
+  transform: translateY(-2px);
+}
+
+/* Authentication Card */
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 42px 38px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  animation: authAppear 0.5s ease;
+}
+
+@keyframes authAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Logo */
+
+.auth-logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #294d35;
+  margin-bottom: 20px;
+}
+
+.auth-logo span {
+  color: #bd8b45;
+}
+
+/* Icon */
+
+.auth-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3eee2;
+  border-radius: 50%;
+  font-size: 30px;
+}
+
+/* Heading */
+
+.auth-card h1 {
+  color: #294d35;
+  font-size: 29px;
+  margin-bottom: 12px;
+}
+
+.auth-description {
+  color: #777777;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* Login and Register Tabs */
+
+.auth-tabs {
+  display: flex;
+  background: #f2f3ee;
+  padding: 5px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  background: transparent;
+  color: #666666;
+  font-size: 15px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.auth-tabs button.active {
+  background: #315b3b;
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(49, 91, 59, 0.2);
+}
+
+/* Form Fields */
+
+.auth-field {
+  text-align: left;
+  margin-bottom: 19px;
+}
+
+.auth-field label {
+  display: block;
+  color: #344638;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+
+.auth-field input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dddddd;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+  color: #333333;
+  background: #ffffff;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.auth-field input:focus {
+  border-color: #315b3b;
+  box-shadow: 0 0 0 3px rgba(49, 91, 59, 0.1);
+}
+
+.auth-field input::placeholder {
+  color: #aaaaaa;
+}
+
+/* Password Show / Hide */
+
+.password-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  border: none;
+  background: transparent;
+  color: #315b3b;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* Forgot Password */
+
+.forgot-password {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: -7px;
+  margin-bottom: 22px;
+}
+
+.forgot-password button {
+  border: none;
+  background: transparent;
+  color: #a47737;
+  font-size: 13px;
+}
+
+.forgot-password button:hover {
+  text-decoration: underline;
+}
+
+/* Main Submit Button */
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 7px;
+  background: #315b3b;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.auth-submit-btn:hover {
+  background: #bd8b45;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(189, 139, 69, 0.25);
+}
+
+/* Switch Login / Register */
+
+.auth-switch {
+  margin-top: 24px;
+  color: #777777;
+  font-size: 13px;
+}
+
+.auth-switch button {
+  border: none;
+  background: transparent;
+  color: #315b3b;
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.auth-switch button:hover {
+  color: #bd8b45;
+  text-decoration: underline;
+}
+
+/* Footer */
+
+.auth-footer {
+  border-top: 1px solid #eeeeee;
+  margin-top: 25px;
+  padding-top: 18px;
+  color: #999999;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+  .heritage-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero-section {
+    padding: 75px 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 36px;
+    line-height: 1.35;
+  }
+
+  .routes-section h2 {
+    font-size: 27px;
+  }
+
+  .auth-page {
+    padding: 100px 15px 35px;
+  }
+
+  .auth-back-btn {
+    top: 20px;
+    left: 15px;
+  }
+
+  .auth-card {
+    padding: 32px 22px;
+  }
+}
+
+@media (max-width: 600px) {
+  .heritage-grid {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+
+  .auth-card h1 {
+    font-size: 25px;
+  }
+}
+
+/* =====================================
+   ACCESSIBILITY
+===================================== */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid #bd8b45;
+  outline-offset: 3px;
+}
+
+/* USER DASHBOARD */
+
+.user-dashboard {
+  padding: 65px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #172b4d, #345b7e);
+  color: white;
+}
+
+.user-dashboard .tagline {
+  color: #f4c36a;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.user-dashboard h1 {
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.user-dashboard > p {
+  color: #e2e8f0;
+  font-size: 16px;
+}
+
+.user-profile-card {
+  max-width: 360px;
+  margin: 35px auto;
+  padding: 30px 20px;
+  background: white;
+  color: #26354a;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.profile-icon {
+  width: 75px;
+  height: 75px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf0f7;
+  border-radius: 50%;
+  font-size: 35px;
+}
+
+.user-profile-card h2 {
+  margin: 15px 0 8px;
+}
+
+.user-profile-card p {
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.user-profile-card span {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #fff2d6;
+  color: #9a6714;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.user-dashboard .explore-btn {
+  background: #e8ad4b;
+  color: #172b4d;
+  border: none;
+  padding: 13px 28px;
+  border-radius: 7px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.user-dashboard .explore-btn:hover {
+  background: #ffc766;
+  transform: translateY(-2px);
+  transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+  .user-dashboard {
+    padding: 45px 15px;
+  }
+
+  .user-dashboard h1 {
+    font-size: 28px;
+  }
+
+  .user-profile-card {
+    width: 90%;
+  }
+}
+/* Explore Routes - Landmark Cards */
+.heritage-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #f4f1ea;
+}
+
+/* Landmark Details - Main Image */
+.landmark-hero img {
+  width: 100%;
+  height: 420px;
+  object-fit: contain;
+  object-position: center;
+  background-color: #f4f1ea;
+}
+
+/* HERITAGE STORY MODE */
+
+.story-mode-section {
+  margin-top: 55px;
+  padding: 35px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #182c35, #304d4b);
+  color: #ffffff;
+}
+
+.story-mode-heading {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 25px;
+}
+
+.story-mode-heading > span,
+.story-text > span {
+  color: #e8bd78;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.story-mode-heading h2 {
+  color: #ffffff;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.story-mode-heading p {
+  color: #e1e7e5;
+  line-height: 1.7;
+}
+
+.story-mode-btn {
+  display: block;
+  margin: 25px auto;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #d6a65d;
+  color: #182c35;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.story-mode-btn:hover {
+  background: #f0ca8a;
+  transform: translateY(-3px);
+}
+
+.story-mode-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 35px;
+  align-items: start;
+}
+
+.story-image img {
+  width: 100%;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 14px;
+  background: #ffffff;
+}
+
+.story-text h3 {
+  color: #f0ca8a;
+  margin: 12px 0;
+}
+
+.story-text p,
+.story-text li {
+  color: #e7eeee;
+  line-height: 1.8;
+}
+
+.story-text ul {
+  padding-left: 22px;
+}
+
+@media (max-width: 768px) {
+  .story-mode-section {
+    padding: 22px;
+  }
+
+  .story-mode-heading h2 {
+    font-size: 23px;
+  }
+
+  .story-mode-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* HISTORICAL TIMELINE */
+
+.historical-timeline {
+  margin-top: 55px;
+  padding: 35px;
+  background: #f7f3eb;
+  border-radius: 18px;
+}
+
+.timeline-label {
+  color: #a87939;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.historical-timeline > h2 {
+  color: #263d3b;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.historical-timeline > p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.timeline-list {
+  margin-top: 35px;
+  margin-left: 10px;
+  border-left: 3px solid #c99b58;
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0 0 30px 28px;
+}
+
+.timeline-marker {
+  position: absolute;
+  left: -10px;
+  top: 4px;
+  width: 17px;
+  height: 17px;
+  background: #c99b58;
+  border: 3px solid #f7f3eb;
+  border-radius: 50%;
+}
+
+.timeline-event {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.timeline-year {
+  display: inline-block;
+  color: #a87939;
+  font-weight: 800;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.timeline-event h3 {
+  color: #263d3b;
+  margin: 5px 0 10px;
+}
+
+.timeline-event p {
+  color: #666;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.timeline-empty {
+  padding: 18px;
+  background: #ffffff;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .historical-timeline {
+    padding: 22px;
+  }
+
+  .historical-timeline > h2 {
+    font-size: 24px;
+  }
+}
+
+/* BILINGUAL HERITAGE AUDIO GUIDE */
+
+.audio-guide-section {
+  margin: 55px 0;
+  padding: 35px;
+  background: linear-gradient(135deg, #203b38, #315b52);
+  color: #ffffff;
+  border-radius: 18px;
+  text-align: center;
+}
+
+.audio-guide-label {
+  color: #e5bd79;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.audio-guide-section h2 {
+  margin: 12px 0;
+  color: #ffffff;
+}
+
+.audio-guide-section > p {
+  color: #e5e9e6;
+  margin-bottom: 22px;
+}
+
+.audio-language-select {
+  margin: 22px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.audio-language-select label {
+  font-weight: 600;
+}
+
+.audio-language-select select {
+  padding: 11px 16px;
+  border: 1px solid #e5bd79;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #203b38;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.audio-controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.audio-controls button {
+  padding: 12px 20px;
+  border: 1px solid #e5bd79;
+  border-radius: 9px;
+  background: #e5bd79;
+  color: #203b38;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.audio-controls button:hover:not(:disabled) {
+  background: #ffffff;
+  transform: translateY(-2px);
+}
+
+.audio-controls button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.audio-status {
+  min-height: 24px;
+  color: #ffe1a9;
+  font-weight: 600;
+}
+
+.audio-note {
+  margin-top: 15px;
+  color: #d3ded9;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .audio-guide-section {
+    padding: 22px 15px;
+  }
+
+  .audio-controls {
+    gap: 9px;
+  }
+
+  .audio-controls button {
+    padding: 11px 14px;
+  }
+}
+
+/* Website Language Selector */
+.language-selector {
+  padding: 9px 12px;
+  border: 1px solid #c9a66b;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #263238;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.language-selector:hover {
+  border-color: #8b5e34;
+  background: #fff8ed;
+}
+
+.language-selector:focus {
+  box-shadow: 0 0 0 3px rgba(201, 166, 107, 0.2);
+}
+
+/* Navbar spacing fix */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding: 15px 5%;
+}
+
+.navbar h2 {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+
+/* =====================================
+   HERITAGEROUTE - MOBILE IMPROVEMENTS
+===================================== */
+
+@media (max-width: 700px) {
+  /* Navbar */
+  .navbar {
+    padding: 18px 15px;
+    gap: 15px;
+  }
+
+  .navbar h2 {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 14px;
+  }
+
+  .nav-links button {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+
+  .language-selector {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+
+  /* Hero Section */
+  .hero-section {
+    min-height: 420px;
+    padding: 65px 18px;
+  }
+
+  .hero-section h1 {
+    font-size: clamp(28px, 7vw, 36px);
+  }
+
+  .hero-description {
+    font-size: 15px;
+  }
+
+  .tagline {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  /* Routes */
+  .routes-section {
+    padding: 50px 15px;
+  }
+
+  .routes-section h2 {
+    font-size: 25px;
+  }
+
+  .heritage-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .heritage-card {
+    width: 100%;
+  }
+
+  .heritage-card img {
+    height: 220px;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  /* Map */
+  .map-heading h2 {
+    font-size: 25px;
+  }
+
+  .map-container {
+    width: 100%;
+  }
+
+  /* Landmark Details */
+  .landmark-hero img {
+    height: 260px;
+  }
+
+  /* About */
+  .about-section {
+    padding: 50px 18px;
+  }
+
+  .about-section h2 {
+    font-size: 26px;
+  }
+}
+
+/* Extra small mobile screens */
+@media (max-width: 400px) {
+  .navbar h2 {
+    font-size: 22px;
+  }
+
+  .nav-links {
+    gap: 9px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+
+  .nav-links button {
+    padding: 9px 11px;
+    font-size: 12px;
+  }
+
+  .hero-section h1 {
+    font-size: 28px;
+  }
+
+  .explore-btn {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+}
+/* Professional Footer */
+
+.footer {
+  background: #172b25;
+  color: #ffffff;
+  padding: 50px 7% 18px;
+  margin-top: 50px;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer h2 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.footer h2 span {
+  color: #d6a85c;
+}
+
+.footer h3 {
+  color: #e5bd79;
+  margin-bottom: 18px;
+}
+
+.footer p {
+  color: #d1d8d3;
+  line-height: 1.7;
+}
+
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-links a {
+  color: #d1d8d3;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #e5bd79;
+  padding-left: 5px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #52645c;
+  text-align: center;
+  margin-top: 35px;
+  padding-top: 18px;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .footer {
+    padding: 40px 22px 18px;
+  }
+}
