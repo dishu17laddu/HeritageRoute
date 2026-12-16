@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import './App.css'
 
@@ -25,8 +24,12 @@ function Login({ onBack, onLoginSuccess }) {
       : { fullName, email, password }
 
     try {
+      const API =
+        import.meta.env.VITE_API_URL ||
+        'https://heritageroute.onrender.com/api'
+
       const response = await fetch(
-        `${import.meta.env.VITE_API_URL || 'https://heritageroute.onrender.com/api'}/auth/${endpoint}`
+        `${API}/auth/${endpoint}`,
         {
           method: 'POST',
           headers: {
@@ -45,6 +48,7 @@ function Login({ onBack, onLoginSuccess }) {
 
       if (isLogin) {
         localStorage.setItem('heritageToken', data.token)
+
         localStorage.setItem(
           'heritageUser',
           JSON.stringify(data.user)
@@ -59,6 +63,7 @@ function Login({ onBack, onLoginSuccess }) {
         setPassword('')
       }
     } catch (error) {
+      console.error('Authentication error:', error)
       setMessage('Cannot connect to server. Please try again.')
     } finally {
       setLoading(false)

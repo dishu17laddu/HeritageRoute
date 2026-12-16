@@ -1,4 +1,3 @@
-
 import { useState, useEffect } from 'react'
 import './App.css'
 import HeritageMap from './HeritageMap'
@@ -6,7 +5,9 @@ import LandmarkDetails from './LandmarkDetails'
 import Login from './Login'
 import AdminDashboard from './AdminDashboard'
 
-const API = import.meta.env.VITE_API_URL || 'https://heritageroute.onrender.com/api'
+const API =
+  import.meta.env.VITE_API_URL ||
+  'https://heritageroute.onrender.com/api'
 
 function App() {
   const [heritagePlaces, setHeritagePlaces] = useState([])
@@ -59,7 +60,7 @@ function App() {
     retry: isHindi ? 'दोबारा प्रयास करें' : 'Try Again',
     empty: isHindi
       ? 'अभी कोई ऐतिहासिक स्थल उपलब्ध नहीं है।'
-      : 'No  available yet.',
+      : 'No landmarks available yet.',
     more: isHindi ? 'और जानें' : 'Explore More',
     mapTitle: isHindi ? 'विरासत मानचित्र देखें' : 'Explore Heritage Map',
     mapDescription: isHindi
@@ -102,6 +103,7 @@ function App() {
   const fetchLandmarks = async () => {
     try {
       setLoadingPlaces(true)
+      setPlacesError('')
 
       const response = await fetch(`${API}/landmarks`)
       const data = await response.json()
@@ -140,6 +142,7 @@ function App() {
       setHeritagePlaces(formattedPlaces)
       setPlacesError('')
     } catch (error) {
+      console.error('Landmarks API error:', error)
       setPlacesError(error.message || 'Unable to connect to server')
     } finally {
       setLoadingPlaces(false)
@@ -203,8 +206,6 @@ function App() {
 
   return (
     <div className="app">
-
-      {/* Navigation Bar */}
       <nav className="navbar">
         <h2>
           Heritage<span>Route</span>
@@ -249,7 +250,6 @@ function App() {
         </div>
       </nav>
 
-      {/* User Dashboard */}
       {currentUser && (
         <section className="user-dashboard">
           <p className="tagline">{t.journey}</p>
@@ -285,7 +285,6 @@ function App() {
         </section>
       )}
 
-      {/* Hero Section */}
       <section className="hero-section" id="home">
         <p className="tagline">{t.tagline}</p>
 
@@ -321,7 +320,6 @@ function App() {
         </button>
       </section>
 
-      {/* Heritage Routes Section */}
       <section className="routes-section" id="routes">
         <h2>{t.routeTitle}</h2>
         <p>{t.routeDescription}</p>
@@ -373,7 +371,6 @@ function App() {
           </div>
         )}
 
-        {/* Heritage Map */}
         <div className="map-heading">
           <h2>{t.mapTitle}</h2>
           <p>{t.mapDescription}</p>
@@ -399,16 +396,13 @@ function App() {
           )}
       </section>
 
-      {/* About Section */}
       <section className="about-section" id="about">
         <h2>{t.aboutTitle}</h2>
         <p>{t.aboutDescription}</p>
       </section>
 
-      {/* Professional Footer */}
       <footer className="footer">
         <div className="footer-content">
-
           <div className="footer-brand">
             <h2>
               Heritage<span>Route</span>
@@ -431,7 +425,6 @@ function App() {
                 : 'Making India’s historical and cultural heritage accessible through digital technology.'}
             </p>
           </div>
-
         </div>
 
         <div className="footer-bottom">
@@ -440,7 +433,6 @@ function App() {
           </p>
         </div>
       </footer>
-
     </div>
   )
 }
