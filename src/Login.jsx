@@ -26,7 +26,7 @@ function Login({ onBack, onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/auth/${endpoint}`,
+        `${import.meta.env.VITE_API_URL || 'https://heritageroute.onrender.com/api'}/auth/${endpoint}`
         {
           method: 'POST',
           headers: {

@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react'
 import './AdminDashboard.css'
 
-const API = 'http://localhost:5000/api'
+const API = import.meta.env.VITE_API_URL || 'https://heritageroute.onrender.com/api'
 
 const emptyForm = {
   name: '',

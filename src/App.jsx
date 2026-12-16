@@ -6,7 +6,7 @@ import LandmarkDetails from './LandmarkDetails'
 import Login from './Login'
 import AdminDashboard from './AdminDashboard'
 
-const API = 'http://localhost:5000/api'
+const API = import.meta.env.VITE_API_URL || 'https://heritageroute.onrender.com/api'
 
 function App() {
   const [heritagePlaces, setHeritagePlaces] = useState([])
@@ -59,7 +59,7 @@ function App() {
     retry: isHindi ? 'दोबारा प्रयास करें' : 'Try Again',
     empty: isHindi
       ? 'अभी कोई ऐतिहासिक स्थल उपलब्ध नहीं है।'
-      : 'No landmarks available yet.',
+      : 'No  available yet.',
     more: isHindi ? 'और जानें' : 'Explore More',
     mapTitle: isHindi ? 'विरासत मानचित्र देखें' : 'Explore Heritage Map',
     mapDescription: isHindi
@@ -103,7 +103,7 @@ function App() {
     try {
       setLoadingPlaces(true)
 
-      const response = await fetch(`${API}/landmarks`)
+      const response = await `${API}/landmarks`)
       const data = await response.json()
 
       if (!response.ok || !data.success) {
