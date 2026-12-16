@@ -103,7 +103,7 @@ function App() {
     try {
       setLoadingPlaces(true)
 
-      const response = await `${API}/landmarks`)
+      const response = await fetch(`${API}/landmarks`)
       const data = await response.json()
 
       if (!response.ok || !data.success) {
